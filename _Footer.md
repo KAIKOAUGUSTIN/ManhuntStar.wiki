@@ -1,0 +1,1 @@
+ManhuntStar · GPL-3.0 · [Releases](https://github.com/KAIKOAUGUSTIN/ManhuntStar/releases/latest) · [Issues](https://github.com/KAIKOAUGUSTIN/ManhuntStar/issues) · [Discord](https://discord.gg/X6P447F7vx) · Based on T\* by OpaleMC (CC0)
